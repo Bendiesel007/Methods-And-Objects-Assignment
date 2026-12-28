@@ -12,8 +12,8 @@ namespace MethodsAndObjects
                 // Create an Employee instance
                 Employee employee = new Employee
                 {
-                    FirstName = "Sean",
-                    LastName = "Jones",
+                    FirstName = "Sample",
+                    LastName = "Student",
                     Id = 12345
                 };
 
@@ -34,7 +34,4 @@ namespace MethodsAndObjects
 }
 
 
-//Name: John Doe
-//Employee ID: 12345
 
-//Press any key to exit...

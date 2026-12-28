@@ -8,7 +8,7 @@ Class given a void method called SayName() that takes no parameters and simply w
 
 Created another class called Employee, which inherits from the Person class. Gave the Employee class a property called Id and had it be of data type int.
 
-Inside of the Main method, instantiated and initialized an Employee object with a first name of “Sean” and a last name of “Jones”.
+Inside of the Main method, instantiated and initialized an Employee object with a first name of “Sample” and a last name of “Student”.
 
 Program call the superclass method SayName() on the Employee object.
 
